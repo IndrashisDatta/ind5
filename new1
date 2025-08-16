@@ -1,0 +1,20 @@
+AWS :
+
+rpmquery nfs-utils
+systemctl start nfs-server.service
+systemctl status nfs-server.service
+
+Redhat:
+yum install nfs-utils -y
+systemctl start nfs-server.service
+systemctl status nfs-server.service
+
+enable 2049
+in file system go to manage -select region withn security grp that instances u.
+
+now click attach
+copy dns
+make directory with same name in all vms
+paste dns link
+
+now make file inside the mkdir folder
